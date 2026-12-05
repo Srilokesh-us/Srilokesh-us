@@ -1,62 +1,66 @@
 # 👋 Hello, I'm Chollangi Srilokesh
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Aspiring+Data+Analyst;Data+Analytics+Enthusiast;Learning+SQL+%7C+Python+%7C+Excel;Exploring+Power+BI+%26+Tableau;Turning+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Poppins\&weight=600\&size=24\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=850\&lines=Aspiring+Data+Analyst;Data+Analytics+Enthusiast;Learning+SQL+%7C+Python+%7C+Excel;Exploring+Power+BI+%26+Tableau;Turning+Data+Into+Insights)" alt="Typing SVG"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Data+Analytics+Enthusiast;Learning+Excel+%7C+SQL+%7C+Python;Exploring+Power+BI+%26+Tableau;Turning+Raw+Data+Into+Insights+%F0%9F%9A%80" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-📊 Aspiring **Data Analyst | Data Analytics Enthusiast**
+- 📊 Aspiring Data Analyst passionate about data and technology.
+- 🔍 Interested in analyzing datasets, identifying trends, and generating meaningful insights.
+- 🌱 Currently focusing on developing my skills in Data Analytics.
+- 💡 Exploring new technologies and AI-powered tools for data analysis.
+- 🎯 Working towards becoming a skilled Data Analyst through continuous learning and practical projects.
 
-🔍 Interested in analyzing data, identifying patterns, discovering insights, and solving real-world business problems through data.
-
-🌱 **Currently Learning**
+### 📚 Currently Learning
 
 - Microsoft Excel
 - SQL (MySQL)
 - Python for Data Analysis
-- Statistics for Data Analytics
+- Statistics
 - Data Cleaning & Data Preprocessing
-- Data Visualization
-- Power BI & Tableau
 - Exploratory Data Analysis (EDA)
+- Power BI & Tableau
 - AI Tools for Data Analytics
-
-💡 I enjoy exploring datasets, solving analytical problems, building practical projects, and learning new technologies in the field of Data Analytics.
-
-🎯 My goal is to become a skilled Data Analyst by developing strong analytical, technical, and problem-solving skills through continuous learning and hands-on experience.
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="mailto\:srilokeshchollangi369\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Srilokesh-us](https://github.com/Srilokesh-us)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/chollangi-srilokesh](https://linkedin.com/in/chollangi-srilokesh)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/u/Srilokesh_2025/](https://leetcode.com/u/Srilokesh_2025/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.hackerrank.com/profile/srilokeshcholla1](https://www.hackerrank.com/profile/srilokeshcholla1)">
-&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="mailto:srilokeshchollangi369@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Srilokesh-us">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/chollangi-srilokesh">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Srilokesh_2025/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/srilokeshcholla1">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 🛠️ Data Analytics Skills & Technologies
+## 🛠️ Skills & Technologies
 
 ### 📊 Spreadsheet & Data Handling
 
-- Microsoft Excel
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+
 - Data Cleaning
 - Data Formatting
 - Pivot Tables
@@ -66,50 +70,49 @@
 
 ### 🗄️ Database & Query Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 
-- SQL Queries
+- SQL Fundamentals
 - Filtering & Sorting
 - Aggregate Functions
 - Joins & Subqueries
 - Common Table Expressions (CTEs)
 - Window Functions
-- Data Manipulation
 
 ### 🐍 Programming & Data Analysis
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
 
 - Python Fundamentals
-- Pandas
-- NumPy
+- Pandas & NumPy
 - Data Manipulation
-- Exploratory Data Analysis (EDA)
+- Exploratory Data Analysis
 - Data Visualization
 - Matplotlib & Seaborn
 
-### 📈 Business Intelligence & Data Visualization
+### 📈 Business Intelligence & Visualization
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+</p>
 
 - Interactive Dashboards
-- Data Visualization
 - KPI Monitoring
 - Business Reporting
 - Data Storytelling
+- Data Visualization
 
-### 📐 Statistics & Analytical Thinking
+### 📐 Statistics & Analytics
 
 - Descriptive Statistics
 - Mean, Median & Mode
@@ -117,41 +120,38 @@
 - Probability Fundamentals
 - Correlation & Regression
 - Hypothesis Testing Fundamentals
-- Analytical Problem Solving
 
 ### 🤖 AI & Emerging Technologies
 
-- AI-Assisted Data Analysis
 - Generative AI Tools
+- AI-Assisted Data Analysis
 - AI for SQL Query Assistance
 - AI for Python Code Assistance
 - Automated Reporting Exploration
-- AI-Powered Data Insights
 
 ---
 
-## 🚀 Data Analytics Projects & Hands-on Practice
+## 🚀 Projects & Hands-on Practice
 
-I'm continuously developing my analytical skills through practical datasets, projects, and hands-on exercises.
+| Project | Technologies | Description |
+|---|---|---|
+| Supermarket Sales Analysis | Excel | Exploring sales data and business performance |
+| SQL Data Analysis | MySQL | Solving business questions using SQL |
+| Python Data Analysis | Python, Pandas | Data cleaning and exploratory analysis |
+| Sales Dashboard | Power BI | Creating interactive business dashboards |
+| Exploratory Data Analysis | Python | Identifying patterns and trends |
 
-| Project                    | Description                                                      |
-| -------------------------- | ---------------------------------------------------------------- |
-| Supermarket Sales Analysis | Analyzing sales data, product performance, and business insights |
-| Excel Data Analysis        | Cleaning, organizing, and analyzing datasets using Excel         |
-| SQL Data Analysis          | Solving real-world business questions using SQL queries          |
-| Python Data Analysis       | Exploring datasets using Pandas, NumPy, and Matplotlib           |
-| Power BI Dashboard         | Creating interactive dashboards and visual reports               |
-| Exploratory Data Analysis  | Identifying patterns, trends, and relationships in datasets      |
+*I'm continuously working on improving these projects and adding new ones.*
 
 ---
 
 ## 📚 Currently Exploring
 
-- Data Analyst Fresher Job Responsibilities
+- Data Analyst Fresher Job Roles
 - Real-World Business Case Studies
-- Advanced SQL Queries
+- Advanced SQL
 - Python for Data Analytics
-- Power BI & Dashboard Development
+- Power BI Dashboard Development
 - Data Cleaning Techniques
 - Business Intelligence
 - AI Applications in Data Analytics
@@ -161,19 +161,32 @@ I'm continuously developing my analytical skills through practical datasets, pro
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Srilokesh-us&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Srilokesh-us\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Srilokesh-us&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=Srilokesh-us\&theme=tokyonight)" height="165"/> \</p>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Srilokesh-us&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us\&layout=compact\&theme=tokyonight)"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Srilokesh-us&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+</p>
 
 ---
 
 ## 🎯 Career Objective
 
-My objective is to build a career in Data Analytics as a Data Analyst. I am currently focusing on developing my technical skills in Excel, SQL, Python, Statistics, and Data Visualization.
+My objective is to build a successful career in Data Analytics as a Data Analyst.
 
-I believe in learning through practical experience, working with real-world datasets, building meaningful projects, and continuously exploring emerging technologies, including AI in Data Analytics.
+I'm currently focusing on strengthening my knowledge of Excel, SQL, Python, Statistics, and Data Visualization.
 
-My focus is to transform raw data into meaningful insights that support better business decisions.
+I believe in continuous learning, practical experience, and exploring emerging technologies to transform raw data into meaningful insights and support better business decisions.
 
 ---
 
@@ -183,14 +196,17 @@ My focus is to transform raw data into meaningful insights that support better b
 
 ---
 
-\<h3 align="center">
-&#x20; 📊 Learning Today, Analyzing Tomorrow 🚀
-&#x20; \<br/>
-&#x20; ⭐ Thanks for visiting my profile! ⭐
-\</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Today+%F0%9F%93%9A;Analyzing+Tomorrow+%F0%9F%93%8A;Building+My+Future+With+Data+%F0%9F%9A%80" alt="Footer Animation"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Srilokesh-us&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Srilokesh-us\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge&logo=github](https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge\&logo=github)"/>
-&#x20; \<img src="[https://img.shields.io/github/stars/Srilokesh-us?style=for-the-badge&logo=github](https://img.shields.io/github/stars/Srilokesh-us?style=for-the-badge\&logo=github)"/>
-\</p>
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Srilokesh-us&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge&logo=github"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>

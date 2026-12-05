@@ -1,138 +1,179 @@
 # 👋 Hello, I'm Chollangi Srilokesh
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Aspiring+SOC+Analyst;Cybersecurity+Enthusiast;Learning+SIEM+%7C+Threat+Detection;Exploring+Blue+Team+%26+Incident+Response" alt="Typing SVG"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Aspiring+Data+Analyst;Data+Analytics+Enthusiast;Learning+SQL+%7C+Python+%7C+Excel;Exploring+Power+BI+%26+Tableau;Turning+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Poppins\&weight=600\&size=24\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=850\&lines=Aspiring+Data+Analyst;Data+Analytics+Enthusiast;Learning+SQL+%7C+Python+%7C+Excel;Exploring+Power+BI+%26+Tableau;Turning+Data+Into+Insights)" alt="Typing SVG"/>
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-🔐 Aspiring **SOC Analyst | Cybersecurity Enthusiast**
+📊 Aspiring **Data Analyst | Data Analytics Enthusiast**
 
-🛡️ Passionate about identifying security threats, analyzing suspicious activities, monitoring security events, and protecting systems from cyberattacks.
+🔍 Interested in analyzing data, identifying patterns, discovering insights, and solving real-world business problems through data.
 
 🌱 **Currently Learning**
-- Cybersecurity Fundamentals
-- Security Operations Center (SOC)
-- SIEM Tools – Splunk
-- Windows Event Logs & Sysmon
-- Network Security & Protocols
-- Threat Detection & Incident Response
-- Malware Analysis Fundamentals
-- Linux Fundamentals
 
-💡 I enjoy exploring real-world cyberattack scenarios, performing security investigations, and developing practical cybersecurity skills through hands-on labs.
+- Microsoft Excel
+- SQL (MySQL)
+- Python for Data Analysis
+- Statistics for Data Analytics
+- Data Cleaning & Data Preprocessing
+- Data Visualization
+- Power BI & Tableau
+- Exploratory Data Analysis (EDA)
+- AI Tools for Data Analytics
 
-🎯 My goal is to become a skilled SOC Analyst and contribute to building a safer digital environment.
+💡 I enjoy exploring datasets, solving analytical problems, building practical projects, and learning new technologies in the field of Data Analytics.
+
+🎯 My goal is to become a skilled Data Analyst by developing strong analytical, technical, and problem-solving skills through continuous learning and hands-on experience.
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="mailto:srilokeshchollangi369@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Srilokesh-us">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/chollangi-srilokesh">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/Srilokesh_2025/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/srilokeshcholla1">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="mailto\:srilokeshchollangi369\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Srilokesh-us](https://github.com/Srilokesh-us)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/chollangi-srilokesh](https://linkedin.com/in/chollangi-srilokesh)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/Srilokesh_2025/](https://leetcode.com/u/Srilokesh_2025/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.hackerrank.com/profile/srilokeshcholla1](https://www.hackerrank.com/profile/srilokeshcholla1)">
+&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🛠️ Cybersecurity Skills & Technologies
+## 🛠️ Data Analytics Skills & Technologies
 
-### 🔍 Security Operations & Blue Team
-- Security Monitoring
-- Threat Detection
-- Security Event Analysis
-- Incident Response Fundamentals
-- Log Analysis
-- Vulnerability Management Fundamentals
+### 📊 Spreadsheet & Data Handling
 
-### 🛡️ SIEM & Security Tools
-<p>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows_Event_Viewer-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
-</p>
+- Microsoft Excel
+- Data Cleaning
+- Data Formatting
+- Pivot Tables
+- Lookup Functions
+- Conditional Formatting
+- Data Validation
 
-### 💻 Programming & Operating Systems
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+### 🗄️ Database & Query Languages
 
-### 🌐 Networking & Security Fundamentals
-- TCP/IP, DNS, HTTP/HTTPS
-- OSI Model
-- Firewalls & Ports
-- Common Cyberattacks
-- Phishing & Malware
-- Password Attacks
-- Network Traffic Analysis
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+\</p>
+
+- SQL Queries
+- Filtering & Sorting
+- Aggregate Functions
+- Joins & Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- Data Manipulation
+
+### 🐍 Programming & Data Analysis
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\</p>
+
+- Python Fundamentals
+- Pandas
+- NumPy
+- Data Manipulation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Matplotlib & Seaborn
+
+### 📈 Business Intelligence & Data Visualization
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
+\</p>
+
+- Interactive Dashboards
+- Data Visualization
+- KPI Monitoring
+- Business Reporting
+- Data Storytelling
+
+### 📐 Statistics & Analytical Thinking
+
+- Descriptive Statistics
+- Mean, Median & Mode
+- Standard Deviation & Variance
+- Probability Fundamentals
+- Correlation & Regression
+- Hypothesis Testing Fundamentals
+- Analytical Problem Solving
+
+### 🤖 AI & Emerging Technologies
+
+- AI-Assisted Data Analysis
+- Generative AI Tools
+- AI for SQL Query Assistance
+- AI for Python Code Assistance
+- Automated Reporting Exploration
+- AI-Powered Data Insights
 
 ---
 
-## 🚀 Cybersecurity Projects & Hands-on Labs
+## 🚀 Data Analytics Projects & Hands-on Practice
 
-I'm continuously building practical cybersecurity knowledge through hands-on projects and security labs.
+I'm continuously developing my analytical skills through practical datasets, projects, and hands-on exercises.
 
-| Project | Description |
-|---|---|
-| SOC Home Lab | Building a virtual cybersecurity lab using VirtualBox and Windows/Linux |
-| Windows Log Analysis | Investigating Windows Event Logs to identify suspicious activities |
-| Splunk SIEM Lab | Learning log ingestion, searching, monitoring, and security alert analysis |
-| Sysmon Monitoring | Monitoring process creation and network connections |
-| Network Traffic Analysis | Exploring network packets and suspicious traffic using Wireshark |
-| Python Security Scripts | Developing Python scripts for basic security automation |
+| Project                    | Description                                                      |
+| -------------------------- | ---------------------------------------------------------------- |
+| Supermarket Sales Analysis | Analyzing sales data, product performance, and business insights |
+| Excel Data Analysis        | Cleaning, organizing, and analyzing datasets using Excel         |
+| SQL Data Analysis          | Solving real-world business questions using SQL queries          |
+| Python Data Analysis       | Exploring datasets using Pandas, NumPy, and Matplotlib           |
+| Power BI Dashboard         | Creating interactive dashboards and visual reports               |
+| Exploratory Data Analysis  | Identifying patterns, trends, and relationships in datasets      |
 
 ---
 
 ## 📚 Currently Exploring
 
-- SOC Analyst Level 1 Responsibilities
-- MITRE ATT&CK Framework
-- SIEM Alert Investigation
-- Indicators of Compromise (IOCs)
-- Threat Intelligence
-- Endpoint Detection & Response (EDR)
-- Malware Detection Techniques
+- Data Analyst Fresher Job Responsibilities
+- Real-World Business Case Studies
+- Advanced SQL Queries
+- Python for Data Analytics
+- Power BI & Dashboard Development
+- Data Cleaning Techniques
+- Business Intelligence
+- AI Applications in Data Analytics
+- Data-Driven Decision Making
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Srilokesh-us&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Srilokesh-us&theme=tokyonight" height="165"/>
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Srilokesh-us&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Srilokesh-us\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Srilokesh-us&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=Srilokesh-us\&theme=tokyonight)" height="165"/> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us&layout=compact&theme=tokyonight"/>
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Srilokesh-us\&layout=compact\&theme=tokyonight)"/> \</p>
 
 ---
 
 ## 🎯 Career Objective
 
-My objective is to build a career in Cybersecurity as a SOC Analyst. I am focused on developing strong skills in security monitoring, SIEM tools, log analysis, threat detection, and incident response.
+My objective is to build a career in Data Analytics as a Data Analyst. I am currently focusing on developing my technical skills in Excel, SQL, Python, Statistics, and Data Visualization.
 
-I believe in continuous learning, practical experience, and staying updated with emerging cybersecurity threats and defensive technologies.
+I believe in learning through practical experience, working with real-world datasets, building meaningful projects, and continuously exploring emerging technologies, including AI in Data Analytics.
+
+My focus is to transform raw data into meaningful insights that support better business decisions.
 
 ---
 
@@ -142,14 +183,14 @@ I believe in continuous learning, practical experience, and staying updated with
 
 ---
 
-<h3 align="center">
-  🔐 Learning Today, Defending Tomorrow 🛡️
-  <br/>
-  ⭐ Thanks for visiting my profile! ⭐
-</h3>
+\<h3 align="center">
+&#x20; 📊 Learning Today, Analyzing Tomorrow 🚀
+&#x20; \<br/>
+&#x20; ⭐ Thanks for visiting my profile! ⭐
+\</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Srilokesh-us&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/github/stars/Srilokesh-us?style=for-the-badge&logo=github"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Srilokesh-us&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Srilokesh-us\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge&logo=github](https://img.shields.io/github/followers/Srilokesh-us?style=for-the-badge\&logo=github)"/>
+&#x20; \<img src="[https://img.shields.io/github/stars/Srilokesh-us?style=for-the-badge&logo=github](https://img.shields.io/github/stars/Srilokesh-us?style=for-the-badge\&logo=github)"/>
+\</p>

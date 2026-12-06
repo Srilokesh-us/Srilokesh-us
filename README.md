@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Chollangi Srilokesh
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+Python+Backend+Developer+%F0%9F%90%8D;Python+Development+Enthusiast;Learning+Python+%7C+Django+%7C+FastAPI;Exploring+REST+APIs+%26+Databases;Building+Scalable+Backend+Applications+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+SOC+Analyst+%F0%9F%9B%A1%EF%B8%8F;Cybersecurity+Enthusiast;Learning+SIEM+%7C+Networking+%7C+Linux;Exploring+Threat+Detection+%26+Incident+Response;Building+My+Cybersecurity+Skills+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -12,24 +12,28 @@
 
 ## 🚀 About Me
 
-- 🐍 Aspiring Python Backend Developer passionate about programming and technology.
-- 💻 Interested in building backend applications, APIs, and server-side systems.
-- 🌱 Currently focusing on developing my Python backend development skills.
-- 🔍 Exploring web frameworks, databases, and backend architectures.
-- 🎯 Working towards becoming a skilled Backend Developer through continuous learning and practical projects.
+- 🛡️ Aspiring SOC Analyst passionate about cybersecurity and information security.
+- 🔐 Interested in security monitoring, threat detection, and incident response.
+- 🌱 Currently focusing on developing my Security Operations Center skills.
+- 🔍 Exploring SIEM tools, network security, endpoint security, and threat intelligence.
+- 🎯 Working towards becoming a skilled SOC Analyst through continuous learning and practical security labs.
 
 ### 📚 Currently Learning
 
-- Python Programming
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Django
-- Flask & FastAPI
-- REST API Development
-- SQL & Database Management
-- Authentication & Authorization
-- Git & GitHub
-- Backend Development Fundamentals
+- Cybersecurity Fundamentals
+- Networking Fundamentals
+- TCP/IP & OSI Model
+- Linux Fundamentals
+- Windows Operating System
+- Security Monitoring
+- SIEM Fundamentals
+- Log Analysis
+- Threat Detection
+- Incident Response
+- Vulnerability Management
+- Threat Intelligence
+- MITRE ATT&CK Framework
+- Security Operations Center (SOC) Fundamentals
 
 ---
 
@@ -57,113 +61,145 @@
 
 ## 🛠️ Skills & Technologies
 
-### 🐍 Programming Language
+### 🌐 Networking Fundamentals
 
 <p>
+  <img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
+
+- OSI Model
+- TCP/IP Model
+- IP Addressing
+- Subnetting Fundamentals
+- DNS & DHCP
+- HTTP & HTTPS
+- Common Network Protocols
+- Ports & Services
+- Firewalls
+- VPN Fundamentals
+- Network Traffic Analysis
+
+### 🖥️ Operating Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+</p>
+
+- Linux Fundamentals
+- Linux Commands
+- File Permissions
+- Process Management
+- Log Management
+- Windows Fundamentals
+- Windows Event Logs
+- Windows Security
+- Active Directory Fundamentals
+- PowerShell Fundamentals
+
+### 🛡️ SOC Operations & Security Monitoring
+
+<p>
+  <img src="https://img.shields.io/badge/SOC_Operations-14213D?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SIEM-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Threat_Detection-DC3545?style=for-the-badge"/>
+</p>
+
+- Security Operations Center Fundamentals
+- Security Monitoring
+- Log Analysis
+- Alert Monitoring & Investigation
+- Event Correlation
+- Threat Detection
+- Incident Identification
+- Incident Triage
+- Incident Response Lifecycle
+- Security Incident Documentation
+- False Positive Identification
+- Escalation Procedures
+- IOC Analysis
+
+### 🔍 SIEM Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elastic_SIEM-005571?style=for-the-badge&logo=elastic&logoColor=white"/>
+</p>
+
+- SIEM Fundamentals
+- Splunk Fundamentals
+- SPL Fundamentals
+- Microsoft Sentinel Fundamentals
+- KQL Fundamentals
+- Log Collection & Analysis
+- Security Alert Investigation
+- Dashboard Monitoring
+- Event Correlation
+- Threat Hunting Fundamentals
+
+### 🦠 Endpoint Security & Threat Analysis
+
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge&logo=wazuh&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+</p>
+
+- Endpoint Detection & Response (EDR)
+- Endpoint Security Monitoring
+- Windows Sysmon
+- Wazuh Fundamentals
+- Malware Analysis Fundamentals
+- Phishing Email Analysis
+- Suspicious Process Investigation
+- File Hash Analysis
+- Network Packet Analysis
+- Wireshark Fundamentals
+
+### 🔐 Cybersecurity Frameworks & Concepts
+
+<p>
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NIST_Cybersecurity-003366?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CVE-333333?style=for-the-badge"/>
+</p>
+
+- MITRE ATT&CK Framework
+- Cyber Kill Chain
+- NIST Cybersecurity Framework
+- CIA Triad
+- Common Vulnerabilities and Exposures (CVE)
+- Indicators of Compromise (IOC)
+- Threat Intelligence
+- Vulnerability Management
+- Risk Assessment Fundamentals
+- Security Incident Response
+
+### 🧰 Development & Security Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
-- Python Fundamentals
-- Variables & Data Types
-- Conditional Statements & Loops
-- Functions & Modules
-- Object-Oriented Programming (OOP)
-- Exception Handling
-- File Handling
-- List, Tuple, Set & Dictionary
-- Data Structures & Algorithms
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-- Django Fundamentals
-- Flask Fundamentals
-- FastAPI Fundamentals
-- Server-Side Development
-- Routing & URL Handling
-- Request & Response Handling
-- Middleware
-- API Development
-- Backend Application Architecture
-
-### 🔗 API Development
-
-<p>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-- RESTful API Principles
-- HTTP Methods (GET, POST, PUT, PATCH, DELETE)
-- HTTP Status Codes
-- JSON Data Handling
-- API Testing
-- API Integration
-- Authentication & Authorization
-- JWT Authentication
-
-### 🗄️ Database Management
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-- SQL Fundamentals
-- Database Design
-- CRUD Operations
-- Primary & Foreign Keys
-- Joins & Subqueries
-- Database Relationships
-- Database Integration
-- ORM Fundamentals
-
-### 🧰 Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
-- Visual Studio Code
-- PyCharm
+- Nmap Fundamentals
+- Wireshark
+- VirtualBox
+- VMware
+- Kali Linux
 - Git & GitHub
-- Command Line Interface
-- Linux Fundamentals
-- Virtual Environments
-- Package Management (pip)
-- Debugging & Logging
-
-### 🔐 Backend Security
-
-- Password Hashing
-- Authentication & Authorization
-- JWT Fundamentals
-- Input Validation
-- SQL Injection Prevention
-- CORS Fundamentals
-- Environment Variables
-- Secure API Development
-
-### ☁️ Deployment & Emerging Technologies
-
-- Backend Application Deployment
-- Docker Fundamentals
-- Cloud Computing Fundamentals
-- CI/CD Fundamentals
-- Generative AI Tools
-- AI-Assisted Python Development
-- AI for Debugging & Code Optimization
+- Python Fundamentals
+- Bash Scripting
+- PowerShell
+- Regex Fundamentals
 
 ---
 
@@ -171,30 +207,35 @@
 
 | Project | Technologies | Description |
 |---|---|---|
-| Student Management System | Python, MySQL | Managing student records with CRUD operations |
-| REST API Development | Python, FastAPI | Building RESTful APIs for application data |
-| Authentication System | Python, Django | Implementing user registration and login |
-| Task Management API | Python, Flask | Creating APIs to manage tasks and users |
-| Library Management System | Python, MySQL | Managing books, users, and borrowing records |
+| SOC Home Lab | VirtualBox, Windows, Linux | Creating a basic SOC practice environment |
+| SIEM Log Monitoring | Splunk, Windows Logs | Collecting and analyzing security logs |
+| Network Traffic Analysis | Wireshark | Investigating network packets and suspicious traffic |
+| Phishing Email Analysis | Email Headers, VirusTotal | Identifying suspicious emails and malicious indicators |
+| Brute Force Detection | Splunk, Windows Event Logs | Investigating repeated failed login attempts |
+| Vulnerability Assessment | Nmap, Linux | Identifying exposed services and potential vulnerabilities |
 
-*I'm continuously working on improving these projects and adding new ones.*
+*I'm continuously working on improving my cybersecurity skills and documenting hands-on security investigations.*
 
 ---
 
 ## 📚 Currently Exploring
 
-- Python Backend Development
-- Django & Django REST Framework
-- FastAPI Application Development
-- REST API Architecture
-- Advanced Python Concepts
-- Data Structures & Algorithms
-- Database Optimization
-- Authentication & Authorization
-- Backend Security
-- Docker & Deployment
-- Real-World Backend Projects
-- AI Applications in Software Development
+- SOC Analyst Level 1 Skills
+- SIEM Implementation & Monitoring
+- Splunk Search Processing Language (SPL)
+- Microsoft Sentinel & KQL
+- Windows Event Log Analysis
+- Linux Log Analysis
+- Network Traffic Investigation
+- Phishing Analysis
+- Malware Analysis Fundamentals
+- Incident Response
+- Threat Hunting
+- MITRE ATT&CK Framework
+- Endpoint Detection & Response
+- Vulnerability Management
+- Threat Intelligence
+- Python for Cybersecurity
 
 ---
 
@@ -211,21 +252,23 @@
 
 ---
 
-## 🐍 Contribution Activity
+## 🛡️ Cybersecurity Learning Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
+  <img src="https://img.shields.io/badge/Focus-SOC_Analysis-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Threat_Detection-DC3545?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Incident_Response-198754?style=for-the-badge"/>
 </p>
 
 ---
 
 ## 🎯 Career Objective
 
-My objective is to build a successful career in Python Backend Development.
+My objective is to build a successful career as a SOC Analyst.
 
-I'm currently focusing on strengthening my knowledge of Python, Django, FastAPI, SQL, REST APIs, and backend development concepts.
+I'm currently focusing on strengthening my knowledge of networking, Linux, Windows security, SIEM tools, log analysis, threat detection, and incident response.
 
-I believe in continuous learning, practical experience, and building real-world applications to develop efficient, secure, and scalable backend systems.
+I believe in continuous learning, practical security investigations, and hands-on lab experience to develop the skills required to identify, analyze, and respond to cybersecurity threats.
 
 ---
 
@@ -236,7 +279,7 @@ I believe in continuous learning, practical experience, and building real-world 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Today+%F0%9F%93%9A;Coding+Tomorrow+%F0%9F%92%BB;Building+My+Future+With+Python+%F0%9F%9A%80" alt="Footer Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Cybersecurity+Today+%F0%9F%93%9A;Analyzing+Threats+Tomorrow+%F0%9F%94%8D;Building+a+Safer+Digital+Future+%F0%9F%9B%A1%EF%B8%8F" alt="Footer Animation"/>
 </p>
 
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>

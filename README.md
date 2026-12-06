@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Chollangi Srilokesh
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Data+Analytics+Enthusiast;Learning+Excel+%7C+SQL+%7C+Python;Exploring+Power+BI+%26+Tableau;Turning+Raw+Data+Into+Insights+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+Python+Backend+Developer+%F0%9F%90%8D;Python+Development+Enthusiast;Learning+Python+%7C+Django+%7C+FastAPI;Exploring+REST+APIs+%26+Databases;Building+Scalable+Backend+Applications+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -12,22 +12,24 @@
 
 ## 🚀 About Me
 
-- 📊 Aspiring Data Analyst passionate about data and technology.
-- 🔍 Interested in analyzing datasets, identifying trends, and generating meaningful insights.
-- 🌱 Currently focusing on developing my skills in Data Analytics.
-- 💡 Exploring new technologies and AI-powered tools for data analysis.
-- 🎯 Working towards becoming a skilled Data Analyst through continuous learning and practical projects.
+- 🐍 Aspiring Python Backend Developer passionate about programming and technology.
+- 💻 Interested in building backend applications, APIs, and server-side systems.
+- 🌱 Currently focusing on developing my Python backend development skills.
+- 🔍 Exploring web frameworks, databases, and backend architectures.
+- 🎯 Working towards becoming a skilled Backend Developer through continuous learning and practical projects.
 
 ### 📚 Currently Learning
 
-- Microsoft Excel
-- SQL (MySQL)
-- Python for Data Analysis
-- Statistics
-- Data Cleaning & Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Power BI & Tableau
-- AI Tools for Data Analytics
+- Python Programming
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Django
+- Flask & FastAPI
+- REST API Development
+- SQL & Database Management
+- Authentication & Authorization
+- Git & GitHub
+- Backend Development Fundamentals
 
 ---
 
@@ -55,79 +57,113 @@
 
 ## 🛠️ Skills & Technologies
 
-### 📊 Spreadsheet & Data Handling
-
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</p>
-
-- Data Cleaning
-- Data Formatting
-- Pivot Tables
-- Lookup Functions
-- Conditional Formatting
-- Data Validation
-
-### 🗄️ Database & Query Languages
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-- SQL Fundamentals
-- Filtering & Sorting
-- Aggregate Functions
-- Joins & Subqueries
-- Common Table Expressions (CTEs)
-- Window Functions
-
-### 🐍 Programming & Data Analysis
+### 🐍 Programming Language
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 - Python Fundamentals
-- Pandas & NumPy
-- Data Manipulation
-- Exploratory Data Analysis
-- Data Visualization
-- Matplotlib & Seaborn
+- Variables & Data Types
+- Conditional Statements & Loops
+- Functions & Modules
+- Object-Oriented Programming (OOP)
+- Exception Handling
+- File Handling
+- List, Tuple, Set & Dictionary
+- Data Structures & Algorithms
 
-### 📈 Business Intelligence & Visualization
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 </p>
 
-- Interactive Dashboards
-- KPI Monitoring
-- Business Reporting
-- Data Storytelling
-- Data Visualization
+- Django Fundamentals
+- Flask Fundamentals
+- FastAPI Fundamentals
+- Server-Side Development
+- Routing & URL Handling
+- Request & Response Handling
+- Middleware
+- API Development
+- Backend Application Architecture
 
-### 📐 Statistics & Analytics
+### 🔗 API Development
 
-- Descriptive Statistics
-- Mean, Median & Mode
-- Standard Deviation & Variance
-- Probability Fundamentals
-- Correlation & Regression
-- Hypothesis Testing Fundamentals
+<p>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
 
-### 🤖 AI & Emerging Technologies
+- RESTful API Principles
+- HTTP Methods (GET, POST, PUT, PATCH, DELETE)
+- HTTP Status Codes
+- JSON Data Handling
+- API Testing
+- API Integration
+- Authentication & Authorization
+- JWT Authentication
 
+### 🗄️ Database Management
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+</p>
+
+- SQL Fundamentals
+- Database Design
+- CRUD Operations
+- Primary & Foreign Keys
+- Joins & Subqueries
+- Database Relationships
+- Database Integration
+- ORM Fundamentals
+
+### 🧰 Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</p>
+
+- Visual Studio Code
+- PyCharm
+- Git & GitHub
+- Command Line Interface
+- Linux Fundamentals
+- Virtual Environments
+- Package Management (pip)
+- Debugging & Logging
+
+### 🔐 Backend Security
+
+- Password Hashing
+- Authentication & Authorization
+- JWT Fundamentals
+- Input Validation
+- SQL Injection Prevention
+- CORS Fundamentals
+- Environment Variables
+- Secure API Development
+
+### ☁️ Deployment & Emerging Technologies
+
+- Backend Application Deployment
+- Docker Fundamentals
+- Cloud Computing Fundamentals
+- CI/CD Fundamentals
 - Generative AI Tools
-- AI-Assisted Data Analysis
-- AI for SQL Query Assistance
-- AI for Python Code Assistance
-- Automated Reporting Exploration
+- AI-Assisted Python Development
+- AI for Debugging & Code Optimization
 
 ---
 
@@ -135,11 +171,11 @@
 
 | Project | Technologies | Description |
 |---|---|---|
-| Supermarket Sales Analysis | Excel | Exploring sales data and business performance |
-| SQL Data Analysis | MySQL | Solving business questions using SQL |
-| Python Data Analysis | Python, Pandas | Data cleaning and exploratory analysis |
-| Sales Dashboard | Power BI | Creating interactive business dashboards |
-| Exploratory Data Analysis | Python | Identifying patterns and trends |
+| Student Management System | Python, MySQL | Managing student records with CRUD operations |
+| REST API Development | Python, FastAPI | Building RESTful APIs for application data |
+| Authentication System | Python, Django | Implementing user registration and login |
+| Task Management API | Python, Flask | Creating APIs to manage tasks and users |
+| Library Management System | Python, MySQL | Managing books, users, and borrowing records |
 
 *I'm continuously working on improving these projects and adding new ones.*
 
@@ -147,15 +183,18 @@
 
 ## 📚 Currently Exploring
 
-- Data Analyst Fresher Job Roles
-- Real-World Business Case Studies
-- Advanced SQL
-- Python for Data Analytics
-- Power BI Dashboard Development
-- Data Cleaning Techniques
-- Business Intelligence
-- AI Applications in Data Analytics
-- Data-Driven Decision Making
+- Python Backend Development
+- Django & Django REST Framework
+- FastAPI Application Development
+- REST API Architecture
+- Advanced Python Concepts
+- Data Structures & Algorithms
+- Database Optimization
+- Authentication & Authorization
+- Backend Security
+- Docker & Deployment
+- Real-World Backend Projects
+- AI Applications in Software Development
 
 ---
 
@@ -182,11 +221,11 @@
 
 ## 🎯 Career Objective
 
-My objective is to build a successful career in Data Analytics as a Data Analyst.
+My objective is to build a successful career in Python Backend Development.
 
-I'm currently focusing on strengthening my knowledge of Excel, SQL, Python, Statistics, and Data Visualization.
+I'm currently focusing on strengthening my knowledge of Python, Django, FastAPI, SQL, REST APIs, and backend development concepts.
 
-I believe in continuous learning, practical experience, and exploring emerging technologies to transform raw data into meaningful insights and support better business decisions.
+I believe in continuous learning, practical experience, and building real-world applications to develop efficient, secure, and scalable backend systems.
 
 ---
 
@@ -197,7 +236,7 @@ I believe in continuous learning, practical experience, and exploring emerging t
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Today+%F0%9F%93%9A;Analyzing+Tomorrow+%F0%9F%93%8A;Building+My+Future+With+Data+%F0%9F%9A%80" alt="Footer Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Today+%F0%9F%93%9A;Coding+Tomorrow+%F0%9F%92%BB;Building+My+Future+With+Python+%F0%9F%9A%80" alt="Footer Animation"/>
 </p>
 
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>

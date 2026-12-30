@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Chollangi Srilokesh
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+SOC+Analyst+%F0%9F%9B%A1%EF%B8%8F;Cybersecurity+Enthusiast;Learning+SIEM+%7C+Networking+%7C+Linux;Exploring+Threat+Detection+%26+Incident+Response;Building+My+Cybersecurity+Skills+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Aspiring+MERN+Stack+Developer+%F0%9F%9A%80;Full+Stack+Web+Development+Enthusiast;Learning+MongoDB+%7C+Express.js+%7C+React.js+%7C+Node.js;Building+Dynamic+Web+Applications;Turning+Ideas+Into+Web+Applications+%F0%9F%92%BB" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -12,28 +12,28 @@
 
 ## 🚀 About Me
 
-- 🛡️ Aspiring SOC Analyst passionate about cybersecurity and information security.
-- 🔐 Interested in security monitoring, threat detection, and incident response.
-- 🌱 Currently focusing on developing my Security Operations Center skills.
-- 🔍 Exploring SIEM tools, network security, endpoint security, and threat intelligence.
-- 🎯 Working towards becoming a skilled SOC Analyst through continuous learning and practical security labs.
+- 💻 Aspiring MERN Stack Developer passionate about full-stack web development.
+- 🌱 Currently learning modern web technologies and building practical applications.
+- ⚛️ Interested in developing responsive and dynamic web applications.
+- 🔍 Exploring REST APIs, backend development, databases, and authentication.
+- 🎯 Working towards becoming a skilled Full Stack Developer through continuous learning and hands-on projects.
+- 💡 Enjoy solving problems and transforming ideas into real-world applications.
 
 ### 📚 Currently Learning
 
-- Cybersecurity Fundamentals
-- Networking Fundamentals
-- TCP/IP & OSI Model
-- Linux Fundamentals
-- Windows Operating System
-- Security Monitoring
-- SIEM Fundamentals
-- Log Analysis
-- Threat Detection
-- Incident Response
-- Vulnerability Management
-- Threat Intelligence
-- MITRE ATT&CK Framework
-- Security Operations Center (SOC) Fundamentals
+- HTML5 & CSS3
+- JavaScript (ES6+)
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- REST API Development
+- CRUD Operations
+- Authentication & Authorization
+- Database Management
+- Git & GitHub
+- Responsive Web Design
+- Data Structures & Algorithms
 
 ---
 
@@ -61,145 +61,94 @@
 
 ## 🛠️ Skills & Technologies
 
-### 🌐 Networking Fundamentals
+### 🌐 Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
-- OSI Model
-- TCP/IP Model
-- IP Addressing
-- Subnetting Fundamentals
-- DNS & DHCP
-- HTTP & HTTPS
-- Common Network Protocols
-- Ports & Services
-- Firewalls
-- VPN Fundamentals
-- Network Traffic Analysis
+- HTML5 Fundamentals
+- CSS3 & Flexbox
+- CSS Grid & Responsive Design
+- JavaScript ES6+
+- DOM Manipulation
+- React.js Fundamentals
+- Components & Props
+- React Hooks
+- State Management
+- React Router
 
-### 🖥️ Operating Systems
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
 </p>
 
-- Linux Fundamentals
-- Linux Commands
-- File Permissions
-- Process Management
-- Log Management
-- Windows Fundamentals
-- Windows Event Logs
-- Windows Security
-- Active Directory Fundamentals
-- PowerShell Fundamentals
+- Node.js Fundamentals
+- Express.js Framework
+- RESTful API Development
+- HTTP Methods & Status Codes
+- Middleware
+- Routing & Controllers
+- CRUD Operations
+- Error Handling
+- Authentication & Authorization
+- JWT Authentication
+- Password Hashing
 
-### 🛡️ SOC Operations & Security Monitoring
+### 🗄️ Database Management
 
 <p>
-  <img src="https://img.shields.io/badge/SOC_Operations-14213D?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SIEM-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Threat_Detection-DC3545?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-- Security Operations Center Fundamentals
-- Security Monitoring
-- Log Analysis
-- Alert Monitoring & Investigation
-- Event Correlation
-- Threat Detection
-- Incident Identification
-- Incident Triage
-- Incident Response Lifecycle
-- Security Incident Documentation
-- False Positive Identification
-- Escalation Procedures
-- IOC Analysis
+- MongoDB Fundamentals
+- NoSQL Database Concepts
+- Collections & Documents
+- CRUD Operations
+- MongoDB Queries
+- Mongoose ODM
+- Schema Design
+- Database Relationships
+- MySQL Fundamentals
+- SQL Queries
 
-### 🔍 SIEM Tools
+### 💻 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IBM_QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elastic_SIEM-005571?style=for-the-badge&logo=elastic&logoColor=white"/>
-</p>
-
-- SIEM Fundamentals
-- Splunk Fundamentals
-- SPL Fundamentals
-- Microsoft Sentinel Fundamentals
-- KQL Fundamentals
-- Log Collection & Analysis
-- Security Alert Investigation
-- Dashboard Monitoring
-- Event Correlation
-- Threat Hunting Fundamentals
-
-### 🦠 Endpoint Security & Threat Analysis
-
-<p>
-  <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge&logo=wazuh&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-</p>
-
-- Endpoint Detection & Response (EDR)
-- Endpoint Security Monitoring
-- Windows Sysmon
-- Wazuh Fundamentals
-- Malware Analysis Fundamentals
-- Phishing Email Analysis
-- Suspicious Process Investigation
-- File Hash Analysis
-- Network Packet Analysis
-- Wireshark Fundamentals
-
-### 🔐 Cybersecurity Frameworks & Concepts
-
-<p>
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NIST_Cybersecurity-003366?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CVE-333333?style=for-the-badge"/>
-</p>
-
-- MITRE ATT&CK Framework
-- Cyber Kill Chain
-- NIST Cybersecurity Framework
-- CIA Triad
-- Common Vulnerabilities and Exposures (CVE)
-- Indicators of Compromise (IOC)
-- Threat Intelligence
-- Vulnerability Management
-- Risk Assessment Fundamentals
-- Security Incident Response
-
-### 🧰 Development & Security Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
-- Nmap Fundamentals
-- Wireshark
-- VirtualBox
-- VMware
-- Kali Linux
-- Git & GitHub
+- JavaScript Programming
 - Python Fundamentals
-- Bash Scripting
-- PowerShell
-- Regex Fundamentals
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Problem Solving
+
+### 🧰 Development Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
+</p>
+
+- Visual Studio Code
+- Git & GitHub
+- Postman API Testing
+- npm Package Management
+- Chrome Developer Tools
+- Command Line Fundamentals
 
 ---
 
@@ -207,35 +156,32 @@
 
 | Project | Technologies | Description |
 |---|---|---|
-| SOC Home Lab | VirtualBox, Windows, Linux | Creating a basic SOC practice environment |
-| SIEM Log Monitoring | Splunk, Windows Logs | Collecting and analyzing security logs |
-| Network Traffic Analysis | Wireshark | Investigating network packets and suspicious traffic |
-| Phishing Email Analysis | Email Headers, VirusTotal | Identifying suspicious emails and malicious indicators |
-| Brute Force Detection | Splunk, Windows Event Logs | Investigating repeated failed login attempts |
-| Vulnerability Assessment | Nmap, Linux | Identifying exposed services and potential vulnerabilities |
+| Personal Portfolio | React.js, CSS | A responsive personal portfolio website |
+| Todo Application | React.js, JavaScript | Task management with CRUD functionality |
+| Weather Application | React.js, REST API | Fetching and displaying weather information |
+| Blog Application | MERN Stack | Creating and managing blog posts |
+| Authentication System | Node.js, Express.js, MongoDB | User registration and login using JWT |
+| E-commerce Application | MERN Stack | Full-stack shopping application with product management |
 
-*I'm continuously working on improving my cybersecurity skills and documenting hands-on security investigations.*
+*Continuously working on practical projects to strengthen my frontend and backend development skills.*
 
 ---
 
 ## 📚 Currently Exploring
 
-- SOC Analyst Level 1 Skills
-- SIEM Implementation & Monitoring
-- Splunk Search Processing Language (SPL)
-- Microsoft Sentinel & KQL
-- Windows Event Log Analysis
-- Linux Log Analysis
-- Network Traffic Investigation
-- Phishing Analysis
-- Malware Analysis Fundamentals
-- Incident Response
-- Threat Hunting
-- MITRE ATT&CK Framework
-- Endpoint Detection & Response
-- Vulnerability Management
-- Threat Intelligence
-- Python for Cybersecurity
+- MERN Stack Development
+- Advanced JavaScript Concepts
+- React.js & Component Architecture
+- Node.js & Express.js
+- RESTful API Development
+- MongoDB & Mongoose
+- JWT Authentication
+- Backend Architecture
+- API Integration
+- Database Design
+- Full Stack Application Development
+- Application Deployment
+- Data Structures & Algorithms
 
 ---
 
@@ -252,23 +198,23 @@
 
 ---
 
-## 🛡️ Cybersecurity Learning Activity
+## 💻 Development Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-SOC_Analysis-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-Threat_Detection-DC3545?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-Incident_Response-198754?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Frontend_Development-61DAFB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Backend_Development-339933?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Full_Stack_Development-764ABC?style=for-the-badge"/>
 </p>
 
 ---
 
 ## 🎯 Career Objective
 
-My objective is to build a successful career as a SOC Analyst.
+My objective is to build a successful career as a **MERN Stack Developer**.
 
-I'm currently focusing on strengthening my knowledge of networking, Linux, Windows security, SIEM tools, log analysis, threat detection, and incident response.
+I'm currently focusing on strengthening my knowledge of JavaScript, React.js, Node.js, Express.js, and MongoDB to develop scalable and responsive full-stack web applications.
 
-I believe in continuous learning, practical security investigations, and hands-on lab experience to develop the skills required to identify, analyze, and respond to cybersecurity threats.
+I believe in continuous learning, problem-solving, and hands-on project development to build the technical skills required to create efficient, user-friendly, and impactful web applications.
 
 ---
 
@@ -279,7 +225,7 @@ I believe in continuous learning, practical security investigations, and hands-o
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Learning+Cybersecurity+Today+%F0%9F%93%9A;Analyzing+Threats+Tomorrow+%F0%9F%94%8D;Building+a+Safer+Digital+Future+%F0%9F%9B%A1%EF%B8%8F" alt="Footer Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Learning+Web+Development+Today+%F0%9F%93%9A;Building+Full+Stack+Applications+Tomorrow+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Footer Animation"/>
 </p>
 
 <h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
